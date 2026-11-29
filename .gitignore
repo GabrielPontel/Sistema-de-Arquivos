@@ -1,0 +1,4 @@
+fs/
+*.o
+shell
+shell.exe
